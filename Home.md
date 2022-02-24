@@ -4,3 +4,4 @@ Welcome to the awesomeshot wiki!
 - **General**
   - [Dependencies](https://github.com/mayTermux/awesomeshot/wiki/Dependencies)
   - [Installation](https://github.com/mayTermux/awesomeshot/wiki/Installation)
+  - [Customizing Config File](https://github.com/mayTermux/awesomeshot/wiki/Customizing-Config-File)
