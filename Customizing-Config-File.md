@@ -51,7 +51,7 @@ This variable is location backup file original photo or screenshot (default valu
 ## <a name="convert"></a>Convert
 This variable is option for imagemagick execute
 
-### <a name="rounded-corner"></a>Rounded Corner
+## <a name="rounded-corner"></a>Rounded Corner
 This variable handle border-radius of image. you can edit rounded size by editing this variable
 
 ![Screenshot_2022-02-24_20-42-44](https://user-images.githubusercontent.com/66439853/155535728-250ad7ed-9f54-4f4c-a6e5-9afc211d4a2b.png)
@@ -92,3 +92,15 @@ This variable handle shadow color between image and border (background) color
 > For example I change the Hex Color to Blue
 
 ![image](https://user-images.githubusercontent.com/66439853/155542111-feb3ea86-9657-405d-b547-b4b6133ff886.png)
+
+### <a name="shadow-size"></a>Shadow Size
+This variable handle shadow stroke
+
+## <a name="footer"></a>Footer
+This variable handle watermark image
+
+### <a name="footer-text"></a>
+This value display text or watermark on the image
+> Default value : ` Shot by Awesomeshot`
+
+![image](https://user-images.githubusercontent.com/66439853/155548160-71a7f3cd-31fc-4291-b66c-af6c179f734a.png)
