@@ -3,7 +3,7 @@ Awesomeshot is installed? now what?
 ## Table of Contents
 
 - [Generate default config](#generate-default-config)
-- [Customizing config](#customizing-config)
+- [Customizing config file](#customizing-config-file)
 
 ## <a name="generate-default-config"></a>Generate default config
 
@@ -14,6 +14,6 @@ Awesomeshot will generate default config file at `$HOME/.config/awesomeshot/awes
 > awesomeshot -c
 > ```
 
-## <a name="customizing-config"></a>Customizing config
+## <a name="customizing-config"></a>Customizing config file
 
-[https://github.com/mayTermux/awesomeshot/wiki/Customizing-Info](https://github.com/mayTermux/awesomeshot/wiki/Customizing-Info)
+[https://github.com/mayTermux/awesomeshot/wiki/Customizing-Config-File](https://github.com/mayTermux/awesomeshot/wiki/Customizing-Config-File)
