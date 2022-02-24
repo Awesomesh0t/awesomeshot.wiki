@@ -28,8 +28,12 @@ The awesomeshot config file contains a variable which gives you total freedom ov
 ## <a name="config-file-location"></a>Config File Location
 The awesomeshot config file is `$HOME/.config/awesomeshot/awesomeshot.conf` and awesomeshot will generate default config on first run.
 > **NOTE**: Awesomeshot will not replace the config file if already exists, if you want back to default config you can regenerate with argument `-c` or `--config`, it will ask `Do you want to generate default config [y/N]` if config already exists.
-> ```bash
-> awesomeshot -c
-> ```
+
+```bash
+awesomeshot -c
+```
 
 ## <a name="screenshot-result-path"></a>Screenshot Result PATH
+> **NOTE**: Make sure when your phone take screenshot the result file image PATH is same with this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not same, edit this variable value
+
+![result_image_path](https://user-images.githubusercontent.com/66439853/155513418-d806c58b-c8c2-4168-9858-47de526f86a4.png)
