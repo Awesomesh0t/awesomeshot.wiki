@@ -36,4 +36,4 @@ awesomeshot -c
 ## <a name="screenshot-result-path"></a>Screenshot Result PATH
 > **NOTE**: Make sure when your phone take screenshot the result file image PATH is same with this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not same, edit this variable value
 
-![result_image_path](https://user-images.githubusercontent.com/66439853/155513418-d806c58b-c8c2-4168-9858-47de526f86a4.png)
+![result_image_path2](https://user-images.githubusercontent.com/66439853/155513638-53a6f7e7-b333-46ba-811f-926573f869b6.png)
