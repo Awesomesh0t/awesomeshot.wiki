@@ -50,3 +50,45 @@ This variable is location backup file original photo or screenshot (default valu
 
 ## <a name="convert"></a>Convert
 This variable is option for imagemagick execute
+
+### <a name="rounded-corner"></a>Rounded Corner
+This variable handle border-radius of image. you can edit rounded size by editing this variable
+
+![Screenshot_2022-02-24_20-42-44](https://user-images.githubusercontent.com/66439853/155535728-250ad7ed-9f54-4f4c-a6e5-9afc211d4a2b.png)
+
+> Default rounded size is `15`
+
+![border_radius](https://user-images.githubusercontent.com/66439853/155536594-7cf548cb-35c4-4a05-ab8c-5009a4701a3b.png)
+
+## <a name="border"></a>Border
+This variable handle background image color
+
+### <a name="border-color"></a>Border Color
+> **NOTE**: This variable value using Hex Color (Default value `#F8F9FA` white color)
+
+![border_color](https://user-images.githubusercontent.com/66439853/155537964-35b913b8-ca66-4286-8186-aebc35cf98ab.png)
+
+> For example I change the Hex Color to Blue Sky `#A8D7FE`
+
+![image](https://user-images.githubusercontent.com/66439853/155538500-f226d4a0-34a3-49c1-b9f0-b5750af39916.png)
+
+### <a name="border-size"></a>Border Size
+> This variable handle of border background size (Default border-size `70`)
+
+![border_size](https://user-images.githubusercontent.com/66439853/155538890-2cbb6f17-aa2e-41c3-828d-fc4fb7e20b75.png)
+
+> For example I change the value to lower, it will give minimize background size
+
+![image](https://user-images.githubusercontent.com/66439853/155539593-8f6e4fb1-c429-4af5-8b68-39d377fcc054.png)
+
+## <a name="shadow"></a>Shadow
+This variable handle shadow color between image and border (background) color
+
+### <a name="shadow-color"></a>Shadow Color
+> **NOTE**: This value variable same with `border-color`. Yup! using Hex Color (Default value `#000000` black color)
+
+![shadow](https://user-images.githubusercontent.com/66439853/155540774-29fa54c2-7e4a-48f9-bdbd-ccfe8a510be6.png)
+
+> For example I change the Hex Color to Blue
+
+![image](https://user-images.githubusercontent.com/66439853/155542111-feb3ea86-9657-405d-b547-b4b6133ff886.png)
