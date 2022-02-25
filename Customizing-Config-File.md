@@ -36,7 +36,15 @@ awesomeshot -c
 ## <a name="screenshot-result-path"></a>Screenshot Result PATH
 > **NOTE**: Make sure when your phone take screenshot the result file image PATH is same with this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not same, edit this variable value
 
-![result_image_path2](https://user-images.githubusercontent.com/66439853/155513638-53a6f7e7-b333-46ba-811f-926573f869b6.png)
+You can check you default screenshot PATH by:
+
+1. Take Screenshot
+2. Go to Gallery
+3. Select album `Screenshot`
+4. Select the last image
+5. Click menu detail info
+
+![-210714_temp](https://user-images.githubusercontent.com/66439853/155643682-dd6995e6-e300-4f8a-a75e-ef6781f8752f.jpg)
 
 ## <a name="backup-screenshot-file"></a>Backup Screenshot File
 This variable is option for backup screenshot image file, you can `enable` or `disable` backup image with edit the value of variable (default value is `yes`)
@@ -99,8 +107,55 @@ This variable handle shadow stroke
 ## <a name="footer"></a>Footer
 This variable handle watermark image
 
-### <a name="footer-text"></a>
+### <a name="footer-text"></a>Footer Text
 This value display text or watermark on the image
 > Default value : ` Shot by Awesomeshot`
 
 ![image](https://user-images.githubusercontent.com/66439853/155548160-71a7f3cd-31fc-4291-b66c-af6c179f734a.png)
+
+### <a name="footer-position"></a>Footer Position
+This variable is to define the position value on the footer, the value contain 8 wind direction.
+- `NorthWest`
+- `North`
+- `NortEast`
+- `West`
+- `Center`
+- `East`
+- `SouthWest`
+- `South`
+- `SouthEast`
+
+> Default value `South`
+
+### <a name="footer-xy"></a>Footer XY
+This variable serves to set the position of `X` and `Y`
+> The first value to define `X` and the second value to define `Y`
+> Default value `+0+45`
+
+### <a name="footer-font"></a>Footer Font
+This variable is define font.
+> You can check list font by command `magick convert -list font | grep -iE 'font:.*'`
+>
+> Default value is `JetBrains-Mono-Medium-Nerd-Font-Complete`
+
+![image](https://user-images.githubusercontent.com/66439853/155641904-60730080-7b7f-4f2d-9eaa-58874cdf8a12.png)
+
+### <a name="footer-font-size"></a>Footer Font Size
+This variable set font weight
+> Default value is `30`
+
+### <a name="footer-foreground"></a>Footer Foreground
+This variable set foreground color font
+> Default value is `#000000`
+
+### <a name="footer-background"></a>Footer Background
+This variable set background color font
+> Default value is `none`
+
+## <a name="convert-file-screenshot-to-png"></a>Convert File Screenshot to PNG
+`ImageMagick` requires a `PNG file type` to be able to convert, make sure if your default screenshot is not PNG you have to enable this variable
+> Default value is `yes`
+
+## <a name="open-image-after-editing-image"></a>Open Image After Editing Image
+`awesomeshot` will open the image after convert using imagemagick with `Termux:API` command `termux-open`
+> Default value is `yes`
