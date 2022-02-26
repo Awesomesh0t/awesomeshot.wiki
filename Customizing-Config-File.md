@@ -23,7 +23,7 @@ The awesomeshot config file contains a variable which gives you total freedom ov
     - [Footer Foreground](#footer-foreground)
     - [Footer Background](#footer-background)
 - [Convert File Screenshot to PNG](#convert-file-screenshot-to-png)
-- [Open Image After Editing Image](#open-image-after-editing-image)
+- [Open Image After Image Edited](#open-image-after-image-edited)
 
 ## <a name="config-file-location"></a>Config File Location
 The awesomeshot config file is `$HOME/.config/awesomeshot/awesomeshot.conf` and awesomeshot will generate default config on first run.
@@ -156,6 +156,6 @@ This variable set background color font
 `ImageMagick` requires a `PNG file type` to be able to convert, make sure if your default screenshot is not PNG you have to enable this variable
 > Default value is `yes`
 
-## <a name="open-image-after-editing-image"></a>Open Image After Editing Image
+## <a name="open-image-after-image-edited"></a>Open Image After Image Edited
 `awesomeshot` will open the image after convert using imagemagick with `Termux:API` command `termux-open`
 > Default value is `yes`
