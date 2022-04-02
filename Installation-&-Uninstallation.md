@@ -4,8 +4,12 @@
 
 ## Table of Contents
 - [Android (Termux)](#android-termux)
+  - [Installation](#installation)
+  - [Uninstallation](#uninstallation)
 
 ## Android (Termux)
+
+### Installation
 
 > awesomeshot is not available in the official repos.
 
@@ -19,4 +23,12 @@ git clone --depth=1 https://github.com/mayTermux/awesomeshot.git
 
 ```bash
 make install
+```
+
+### Uninstallation
+
+- Run make uninstall inside the script directory to uninstall the script.
+
+```bash
+make uninstall
 ```
