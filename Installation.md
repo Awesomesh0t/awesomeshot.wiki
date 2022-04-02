@@ -7,28 +7,16 @@
 
 ## Android (Termux)
 
-> awesomeshot not available in the official repos.
+> awesomeshot is not available in the official repos.
 
-- Download or Clone Awesomeshot Repository
+- Download or Clone the latest release.
 
 ```bash
 git clone --depth=1 https://github.com/mayTermux/awesomeshot.git
 ```
 
-- Enter Directory Program
+- Run make install inside the script directory to install the script.
 
 ```bash
-cd awesomeshot
-```
-
-- Copy `aweomseshot` into binary or program folder
-
-```bash
-cp awesomeshot $PREFIX/bin
-```
-
-or
-
-```bash
-install awesomeshot $PREFIX/bin
+make install
 ```
