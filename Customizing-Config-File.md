@@ -86,13 +86,13 @@ convert_border="yes"
 ```
 
 ### <a name="border-color"></a>Border Color
-This variable serves to set border color (background image), change this value to "none" for transparent background, if you want to custom the color, you can change this value with hex color or use the one in the array list.
+This variable serves to set border color (background image), change this value to "none" for a transparent background, if you want to custom the color, you can change this value with a hex color or use the one in the array list.
 
 ```bash
 border_color="${hex_color[0]}"
 ```
 
-> For example I change the Hex Color to Blue Sky `#A8D7FE`
+> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[3]}` or `#A8D7FE`
 
 |White|Blue Sky|
 |--|--|
