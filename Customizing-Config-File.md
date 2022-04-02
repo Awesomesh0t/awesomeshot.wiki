@@ -7,6 +7,11 @@ The awesomeshot config file contains a variable that gives you total freedom ove
 - [Backup Screenshot File](#backup-screenshot-file)
   - [Backup PATH](#backup-path)
 - [Convert](#convert)
+  - [Title Bar](#title-bar)
+    - [Add on Image](#add-on-img)
+    - [Width & Height Bar](#width-and-height-bar)
+      - [Width Bar](#width-bar)
+      - [Height Bar](#height-bar)
   - [Rounded Corner](#rounded-corner)
   - [Border](#border)
     - [Border Color](#border-color)
@@ -62,6 +67,47 @@ path_backup="${HOME}/.config/awesomeshot/backup"
 
 ## <a name="convert"></a>Convert
 This variable is option for imagemagick execute
+
+## <a name="title-bar"></a>Title Bar
+This variable serves to convert the title bar when editing the image, change this value to blank or whatever for disable convert and "yes" for enable function
+
+```bash
+convert_titlebar="yes"
+```
+
+### <a name="add-on-img"></a>Add on Image
+This variable serves to set where the title bar is placed, if "yes" the title bar add to the image, if blank or whatever the title bar will be added out of the image
+
+```bash
+add_on_img=""
+```
+
+### <a name="width-and-height-bar"></a>Width & Height Bar
+This variable serves to set the width and height size of title bar.
+
+> **NOTE (Bug Found)**: Sometimes the title bar result is too big or too small, you can calculate the width & height title bar by getting info width & height of the image with `ImageMagick` and then swap the two positions into variable
+>> ```bash
+>>  width_img=$(magick ${file_name} - format "%w" info:)
+>>  height_img=$(magick ${file_name} - format "%h" info:)
+>>
+>>  if (( ${width_img} > ${height_img} )); then
+>>    height_img=${width_img}
+>>  elif (( ${width_img} < ${height_img} )); then
+>>    width_img=${height_img}
+>>  fi
+>> ```
+
+#### <a name="width-bar"></a>Width Bar
+
+```bash
+width_img=500
+```
+
+#### <a name="height-bar"></a>Height Bar
+
+```bash
+height_img=1000
+```
 
 ## <a name="rounded-corner"></a>Rounded Corner
 This variable serves to convert a rounded corner, change this value to blank or whatever for disable convert, and "yes" for enable function
@@ -205,7 +251,7 @@ footer_xy="+0+45"
 ```
 
 ### <a name="footer-font"></a>Footer Font
-This variable serves to set the font used when converting, you can check the list font available to use for ImageMagick by command: 
+This variable serves to set the font used when converting, you can check the list of fonts available to use for ImageMagick by command: 
 
 ```bash
 magick convert -list font | grep -iE 'font:.*'
@@ -231,7 +277,7 @@ footer_font_size=25
 |![love-linux](https://user-images.githubusercontent.com/66439853/161394094-b02e1d04-cac3-4d6f-ad73-3b9300b72536.png)|![love-linux-15](https://user-images.githubusercontent.com/66439853/161394306-8f582643-f00e-451e-9e20-83736d9edf00.png)|
 
 ### <a name="footer-foreground"></a>Footer Foreground
-This variable serves to set the text color, if you want to custom the color, you can change this value with hex color or use the one in the array list.
+This variable serves to set the text color, if you want to custom the color, you can change this value with a hex color or use the one in the array list.
 
 ```bash
 footer_foreground="${hex_color[1]}"
@@ -245,14 +291,16 @@ footer_background="none"
 ```
 
 ## <a name="convert-file-screenshot-to-png"></a>Convert File Screenshot to PNG
-This variable serves to set the convert image with file type non PNG, change this value to blank or whatever for disable function and "yes" for enable function.
+This variable serves to set the converted image with file type non PNG, change this value to blank or whatever for disable function and "yes" for enable function.
+
+> **NOTE**: `ImageMagick` requires a `PNG` file type to be able to convert, make sure if your default screenshot is not PNG you have to enable this variable
 
 ```bash
 convert_to_png="yes"
 ```
 
 ## <a name="open-image-after-image-edited"></a>Open Image After Image Edited
-This variable serves to open the result of image (when editing finished), change this value to blank or whatever for disable function and "yes" for enable function.
+This variable serves to open the result of the image (when editing is finished), change this value to blank or whatever for disable function, and "yes" for enable function.
 
 ```bash
 open_image=""
