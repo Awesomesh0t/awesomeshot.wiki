@@ -76,17 +76,27 @@ This variable serves to set how many rounded corners
 border_radius=10
 ```
 
+![2022-04-02_23-02](https://user-images.githubusercontent.com/66439853/161391366-b83660a1-333e-44f8-8589-413b304ea3b3.png)
+
 ## <a name="border"></a>Border
-This variable handle background image color
+This variable serves to convert border (background image) when editing the image, change this value to blank or whatever for disable convert and "yes" for enable function
+
+```bash
+convert_border="yes"
+```
 
 ### <a name="border-color"></a>Border Color
-> **NOTE**: This variable value using Hex Color (Default value `#F8F9FA` white color)
+This variable serves to set border color (background image), change this value to "none" for transparent background, if you want to custom the color, you can change this value with hex color or use the one in the array list.
 
-![border_color](https://user-images.githubusercontent.com/66439853/155537964-35b913b8-ca66-4286-8186-aebc35cf98ab.png)
+```bash
+border_color="${hex_color[0]}"
+```
 
 > For example I change the Hex Color to Blue Sky `#A8D7FE`
 
-![image](https://user-images.githubusercontent.com/66439853/155538500-f226d4a0-34a3-49c1-b9f0-b5750af39916.png)
+|White|Blue Sky|
+|--|--|
+|![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|
 
 ### <a name="border-size"></a>Border Size
 > This variable handle of border background size (Default border-size `70`)
