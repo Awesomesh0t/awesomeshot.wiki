@@ -99,25 +99,51 @@ border_color="${hex_color[0]}"
 |![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|
 
 ### <a name="border-size"></a>Border Size
-> This variable handle of border background size (Default border-size `70`)
+This variable serves to set how many size of the border
 
-![border_size](https://user-images.githubusercontent.com/66439853/155538890-2cbb6f17-aa2e-41c3-828d-fc4fb7e20b75.png)
+```bash
+border_size=50
+```
 
-> For example I change the value to lower, it will give minimize background size
+> For example I change the value to lower, it will give minimize background-size
 
-![image](https://user-images.githubusercontent.com/66439853/155539593-8f6e4fb1-c429-4af5-8b68-39d377fcc054.png)
+|50|15|
+|--|--|
+|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|![neofetch2-15](https://user-images.githubusercontent.com/66439853/161391968-1fbf7e90-825d-406d-80e6-643a5a88b686.png)|
 
 ## <a name="shadow"></a>Shadow
-This variable handle shadow color between image and border (background) color
+This variable serves to convert the shadow of image, change this value to blank or whatever for disable function and "yes" for enable function.
+
+```bash
+convert_shadow="yes"
+```
 
 ### <a name="shadow-color"></a>Shadow Color
-> **NOTE**: This value variable same with `border-color`. Yup! using Hex Color (Default value `#000000` black color)
+This variable serves to set shadow color, if you want to custom the color, you can change this value with hex color or use the one in the array list.
 
-![shadow](https://user-images.githubusercontent.com/66439853/155540774-29fa54c2-7e4a-48f9-bdbd-ccfe8a510be6.png)
+```bash
+shadow_color="${hex_color[1]}"
+```
 
-> For example I change the Hex Color to Blue
+> For example I switch color between border-color and shadow-color
 
-![image](https://user-images.githubusercontent.com/66439853/155542111-feb3ea86-9657-405d-b547-b4b6133ff886.png)
+|Border-Color White with Shadow-Color Black |Border-Color Black with Shadow-Color White |
+|--|--|
+|![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch-black](https://user-images.githubusercontent.com/66439853/161392284-5b5f1f57-24e8-44de-8ae0-d40404a88dee.png)|
+
+- First Image:
+
+```bash
+border_color="${hex_color[0]}"
+shadow_color="${hex_color[1]}"
+```
+
+- Second Image:
+
+```bash
+border_color="${hex_color[1]}"
+shadow_color="${hex_color[0]}"
+```
 
 ### <a name="shadow-size"></a>Shadow Size
 This variable handle shadow stroke
