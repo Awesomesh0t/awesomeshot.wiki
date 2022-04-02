@@ -1,4 +1,4 @@
-The awesomeshot config file contains a variable which gives you total freedom over customizing how image is edited.
+The awesomeshot config file contains a variable that gives you total freedom over customizing how an image is edited.
 
 ## Table of Contents
 
@@ -26,7 +26,7 @@ The awesomeshot config file contains a variable which gives you total freedom ov
 - [Open Image After Image Edited](#open-image-after-image-edited)
 
 ## <a name="config-file-location"></a>Config File Location
-The awesomeshot config file is `$HOME/.config/awesomeshot/awesomeshot.conf` and awesomeshot will generate default config on first run.
+The awesomeshot config file is `$HOME/.config/awesomeshot/awesomeshot.conf` and awesomeshot will generate the default config on the first run.
 > **NOTE**: Awesomeshot will not replace the config file if already exists, if you want back to default config you can regenerate with argument `-c` or `--config`, it will ask `Do you want to generate default config [y/N]` if config already exists.
 
 ```bash
@@ -34,11 +34,11 @@ awesomeshot -c
 ```
 
 ## <a name="screenshot-result-path"></a>Screenshot Result PATH
-> **NOTE**: This variable work for argument `-a` or `--auto`. Make sure when your phone take screenshot the result file image PATH is same with this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not same, edit this variable value
+> **NOTE**: This variable works for argument `-a` or `--auto`. Make sure when your phone takes a screenshot the result file image PATH is the same as this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not the same, edit this variable value
 
-You can check you default screenshot PATH by:
+You can check your default screenshot PATH by:
 
-1. Take Screenshot
+1. Take a Screenshot
 2. Go to Gallery
 3. Select album `Screenshot`
 4. Select the last image
@@ -64,7 +64,7 @@ path_backup="${HOME}/.config/awesomeshot/backup"
 This variable is option for imagemagick execute
 
 ## <a name="rounded-corner"></a>Rounded Corner
-This variable serves to convert rounded corner, change this value to blank or whatever for disable convert and "yes" for enable function
+This variable serves to convert a rounded corner, change this value to blank or whatever for disable convert, and "yes" for enable function
 
 ```bash
 convert_rounded="yes"
@@ -99,7 +99,7 @@ border_color="${hex_color[0]}"
 |![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|
 
 ### <a name="border-size"></a>Border Size
-This variable serves to set how many size of the border
+This variable serves to set how many sizes of the border
 
 ```bash
 border_size=50
@@ -112,7 +112,7 @@ border_size=50
 |![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|![neofetch2-15](https://user-images.githubusercontent.com/66439853/161391968-1fbf7e90-825d-406d-80e6-643a5a88b686.png)|
 
 ## <a name="shadow"></a>Shadow
-This variable serves to convert the shadow of image, change this value to blank or whatever for disable function and "yes" for enable function.
+This variable serves to convert the shadow of the image, change this value to blank or whatever for disable function, and "yes" for enable function.
 
 ```bash
 convert_shadow="yes"
@@ -161,16 +161,27 @@ that mean:
 ![shadow-size](https://user-images.githubusercontent.com/66439853/161392872-c45d5cbd-3187-4ac3-b517-65add3fa9884.png)
 
 ## <a name="footer"></a>Footer
-This variable handle watermark image
+This variable serves to convert the footer text, change this value to blank or whatever for disable function, and "yes" for enable function.
+
+```bash
+convert_footer="yes"
+```
 
 ### <a name="footer-text"></a>Footer Text
-This value display text or watermark on the image
-> Default value : ` Shot by Awesomeshot`
+This variable serves to set the text of the footer, if you want to use an icon you can search on [Nerd Font Cheat Sheet](https://www.nerdfonts.com/cheat-sheet).
+> **NOTE**: if you use icons from Nerd Fonts, make sure "footer_font" uses nerd fonts too!
 
-![image](https://user-images.githubusercontent.com/66439853/155548160-71a7f3cd-31fc-4291-b66c-af6c179f734a.png)
+```bash
+footer_text=" Shot by Awesomeshot"
+```
+
+|Default Footer|Custom Footer|
+|--|--|
+|![neofetch-footer](https://user-images.githubusercontent.com/66439853/161393612-8171ade3-a868-438d-8095-6822a10e5434.png)|![neofetch-custom-footer](https://user-images.githubusercontent.com/66439853/161393630-3655f3bf-cc55-474b-bc0d-70ee36e71e42.png)|
+
 
 ### <a name="footer-position"></a>Footer Position
-This variable is to define the position value on the footer, the value contain 8 wind direction.
+This variable serves to set the text position of the footer, the value contains 8 wind directions:
 - `NorthWest`
 - `North`
 - `NortEast`
@@ -181,37 +192,68 @@ This variable is to define the position value on the footer, the value contain 8
 - `South`
 - `SouthEast`
 
-> Default value `South`
+```bash
+footer_position="South"
+```
 
 ### <a name="footer-xy"></a>Footer XY
-This variable serves to set the position of `X` and `Y`
-> The first value to define `X` and the second value to define `Y`
-> Default value `+0+45`
+This variable serves to set the position of "X" and "Y"
+> **NOTE**: The first value to define `X` and the second value to define `Y`
+
+```bash
+footer_xy="+0+45"
+```
 
 ### <a name="footer-font"></a>Footer Font
-This variable is define font.
-> You can check list font by command `magick convert -list font | grep -iE 'font:.*'`
->
-> Default value is `JetBrains-Mono-Medium-Nerd-Font-Complete`
+This variable serves to set the font used when converting, you can check the list font available to use for ImageMagick by command: 
 
-![image](https://user-images.githubusercontent.com/66439853/155641904-60730080-7b7f-4f2d-9eaa-58874cdf8a12.png)
+```bash
+magick convert -list font | grep -iE 'font:.*'
+```
+
+![love-linux](https://user-images.githubusercontent.com/66439853/161394094-b02e1d04-cac3-4d6f-ad73-3b9300b72536.png)
+
+> **NOTE**: Default value `JetBrains-Mono-Medium-Nerd-Font-Complete`
+
+```bash
+footer_font="JetBrains-Mono-Medium-Nerd-Font-Complete"
+```
 
 ### <a name="footer-font-size"></a>Footer Font Size
-This variable set font weight
-> Default value is `30`
+This variable serves to set font size
+
+```bash
+footer_font_size=25
+```
+
+|25|15|
+|--|--|
+|![love-linux](https://user-images.githubusercontent.com/66439853/161394094-b02e1d04-cac3-4d6f-ad73-3b9300b72536.png)|![love-linux-15](https://user-images.githubusercontent.com/66439853/161394306-8f582643-f00e-451e-9e20-83736d9edf00.png)|
 
 ### <a name="footer-foreground"></a>Footer Foreground
-This variable set foreground color font
-> Default value is `#000000`
+This variable serves to set the text color, if you want to custom the color, you can change this value with hex color or use the one in the array list.
+
+```bash
+footer_foreground="${hex_color[1]}"
+```
 
 ### <a name="footer-background"></a>Footer Background
-This variable set background color font
-> Default value is `none`
+This variable serves to set footer background color (background text), change this value to "none" for a transparent background, if you want to custom the color, you can change this value with hex color or use the one in the array list.
+
+```bash
+footer_background="none"
+```
 
 ## <a name="convert-file-screenshot-to-png"></a>Convert File Screenshot to PNG
-`ImageMagick` requires a `PNG file type` to be able to convert, make sure if your default screenshot is not PNG you have to enable this variable
-> Default value is `yes`
+This variable serves to set the convert image with file type non PNG, change this value to blank or whatever for disable function and "yes" for enable function.
+
+```bash
+convert_to_png="yes"
+```
 
 ## <a name="open-image-after-image-edited"></a>Open Image After Image Edited
-`awesomeshot` will open the image after convert using imagemagick with `Termux:API` command `termux-open`
-> Default value is `yes`
+This variable serves to open the result of image (when editing finished), change this value to blank or whatever for disable function and "yes" for enable function.
+
+```bash
+open_image=""
+```
