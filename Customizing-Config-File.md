@@ -146,7 +146,19 @@ shadow_color="${hex_color[0]}"
 ```
 
 ### <a name="shadow-size"></a>Shadow Size
-This variable handle shadow stroke
+This variable serves to set shadow size, this variable has four values:
+
+```bash
+shadow_size="75x30+0+30"
+```
+
+that mean:
+- the bottom shadow is x75
+- the right shadow is +30
+- the top shadow is +0
+- the left shadow is +30
+
+![shadow-size](https://user-images.githubusercontent.com/66439853/161392872-c45d5cbd-3187-4ac3-b517-65add3fa9884.png)
 
 ## <a name="footer"></a>Footer
 This variable handle watermark image
