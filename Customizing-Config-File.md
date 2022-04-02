@@ -34,7 +34,7 @@ awesomeshot -c
 ```
 
 ## <a name="screenshot-result-path"></a>Screenshot Result PATH
-> **NOTE**: Make sure when your phone take screenshot the result file image PATH is same with this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not same, edit this variable value
+> **NOTE**: This variable work for argument `-a` or `--auto`. Make sure when your phone take screenshot the result file image PATH is same with this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not same, edit this variable value
 
 You can check you default screenshot PATH by:
 
@@ -44,29 +44,37 @@ You can check you default screenshot PATH by:
 4. Select the last image
 5. Click menu detail info
 
-![-210714_temp](https://user-images.githubusercontent.com/66439853/155643682-dd6995e6-e300-4f8a-a75e-ef6781f8752f.jpg)
+![doc_2022-04-02_22-45-37](https://user-images.githubusercontent.com/66439853/161390750-0350ce2d-65f1-4465-92e1-7f5ef6a66b10.png)
 
 ## <a name="backup-screenshot-file"></a>Backup Screenshot File
-This variable is option for backup screenshot image file, you can `enable` or `disable` backup image with edit the value of variable (default value is `yes`)
+This variable serves to function to backup original photo (screenshot result), change this value to blank or whatever for disable function and "yes" for enable function
 
-![backup](https://user-images.githubusercontent.com/66439853/155525311-65ef6cc4-85b6-4d5e-b93e-4ef4d5815113.png)
+```bash
+backup="yes"
+```
 
 ### <a name="backup-path"></a>Backup PATH
-This variable is location backup file original photo or screenshot (default value is `${HOME}/.config/awesomeshot/backup`
+This variable serves to set the original photo backup PATH
 
-![path_backup](https://user-images.githubusercontent.com/66439853/155525786-187204c9-bd6e-47f8-a9ae-57ec3a18b4c5.png)
+```bash
+path_backup="${HOME}/.config/awesomeshot/backup"
+```
 
 ## <a name="convert"></a>Convert
 This variable is option for imagemagick execute
 
 ## <a name="rounded-corner"></a>Rounded Corner
-This variable handle border-radius of image. you can edit rounded size by editing this variable
+This variable serves to convert rounded corner, change this value to blank or whatever for disable convert and "yes" for enable function
 
-![Screenshot_2022-02-24_20-42-44](https://user-images.githubusercontent.com/66439853/155535728-250ad7ed-9f54-4f4c-a6e5-9afc211d4a2b.png)
+```bash
+convert_rounded="yes"
+```
 
-> Default rounded size is `15`
+This variable serves to set how many rounded corners
 
-![border_radius](https://user-images.githubusercontent.com/66439853/155536594-7cf548cb-35c4-4a05-ab8c-5009a4701a3b.png)
+```bash
+border_radius=10
+```
 
 ## <a name="border"></a>Border
 This variable handle background image color
