@@ -4,6 +4,7 @@ The awesomeshot config file contains a variable that gives you total freedom ove
 
 - [Config File Location](#config-file-location)
 - [Screenshot Result PATH](#screenshot-result-path)
+- [Convert File Screenshot to PNG](#convert-file-screenshot-to-png)
 - [Backup Screenshot File](#backup-screenshot-file)
   - [Backup PATH](#backup-path)
 - [Convert](#convert)
@@ -27,7 +28,6 @@ The awesomeshot config file contains a variable that gives you total freedom ove
     - [Footer Font Size](#footer-font-size)
     - [Footer Foreground](#footer-foreground)
     - [Footer Background](#footer-background)
-- [Convert File Screenshot to PNG](#convert-file-screenshot-to-png)
 - [Open Image After Image Edited](#open-image-after-image-edited)
 
 ## <a name="config-file-location"></a>Config File Location
@@ -50,6 +50,15 @@ You can check your default screenshot PATH by:
 5. Click menu detail info
 
 ![doc_2022-04-02_22-45-37](https://user-images.githubusercontent.com/66439853/161390750-0350ce2d-65f1-4465-92e1-7f5ef6a66b10.png)
+
+## <a name="convert-file-screenshot-to-png"></a>Convert File Screenshot to PNG
+This variable serves to set the converted image with file type non PNG, change this value to blank or whatever for disable function and "yes" for enable function.
+
+> **NOTE**: `ImageMagick` requires a `PNG` file type to be able to convert, make sure if your default screenshot is not PNG you have to enable this variable
+
+```bash
+convert_to_png="yes"
+```
 
 ## <a name="backup-screenshot-file"></a>Backup Screenshot File
 This variable serves to function to backup original photo (screenshot result), change this value to blank or whatever for disable function and "yes" for enable function
@@ -288,15 +297,6 @@ This variable serves to set footer background color (background text), change th
 
 ```bash
 footer_background="none"
-```
-
-## <a name="convert-file-screenshot-to-png"></a>Convert File Screenshot to PNG
-This variable serves to set the converted image with file type non PNG, change this value to blank or whatever for disable function and "yes" for enable function.
-
-> **NOTE**: `ImageMagick` requires a `PNG` file type to be able to convert, make sure if your default screenshot is not PNG you have to enable this variable
-
-```bash
-convert_to_png="yes"
 ```
 
 ## <a name="open-image-after-image-edited"></a>Open Image After Image Edited
