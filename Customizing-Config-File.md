@@ -72,7 +72,7 @@ backup="yes"
 This variable serves to set the original photo backup PATH
 
 ```bash
-path_backup="${HOME}/.config/awesomeshot/backup"
+path_backup="/sdcard/DCIM/awesomeshot"
 ```
 
 ## <a name="convert"></a>Convert
