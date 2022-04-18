@@ -13,6 +13,7 @@ The awesomeshot config file contains a variable that gives you total freedom ove
     - [Width & Height Bar](#width-and-height-bar)
       - [Width Bar](#width-bar)
       - [Height Bar](#height-bar)
+    - [Title Bar Color](#title-bar-color)
   - [Rounded Corner](#rounded-corner)
   - [Border](#border)
     - [Border Color](#border-color)
@@ -116,6 +117,31 @@ width_img=500
 
 ```bash
 height_img=1000
+```
+
+### <a name="title-bar-color"></a>Title Bar Color
+This variable serves to set titlebar color, if you want to custom the color, you can change this value with hex color or use the one in the array list.
+
+```bash
+border_color="${hex_color[0]}"
+```
+
+> For example I change the Hex Color to Dark Gray by changing the index array list to `${hex_color[2]}` or `#282C34`
+
+|Title Bar Light|Title Bar Dark|
+|--|--|
+|![titlebar_white](https://user-images.githubusercontent.com/66439853/163757515-f876be81-69c2-4ff5-8362-59f668147a23.png)|![titlebar_dark](https://user-images.githubusercontent.com/66439853/163757559-456973dc-4a62-4bb9-ad33-be5164d9e7c7.png)|
+
+- First Image:
+
+```bash
+titlebar_color="${hex_color[0]}"
+```
+
+- Second Image:
+
+```bash
+titlebar_color="${hex_color[2]}"
 ```
 
 ## <a name="rounded-corner"></a>Rounded Corner
