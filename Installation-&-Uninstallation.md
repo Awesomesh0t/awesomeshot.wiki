@@ -11,7 +11,23 @@
 
 ### Installation
 
-> awesomeshot is not available in the official repos.
+#### Official Repository
+
+> **Update: :partying_face: awesomeshot is now available in the official repos.**
+
+- Installation with official repos
+
+```bash
+apt install awesomeshot
+```
+
+or
+
+```bash
+pkg i awesomeshot
+```
+
+#### Download or Clone
 
 - Download or Clone the latest release.
 
