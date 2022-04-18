@@ -13,7 +13,7 @@
 
 #### Official Repository
 
-> **Update: :partying_face: awesomeshot is now available in the official repos.**
+> **Update: :partying_face: awesomeshot is now available in the [official repos](https://github.com/termux/termux-packages/tree/master/packages/awesomeshot)**
 
 - Installation with official repos
 
