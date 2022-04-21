@@ -175,8 +175,6 @@ This variable serves to set how many size of the first border
 first_border_size=7
 ```
 
-> For example I change the value to lower, it will give minimize background-size
-
 |7|15|
 |--|--|
 |![neofetch2](https://i.ibb.co/ZhxYn85/Screenshot-20220421-141337.png)|![neofetch2-15](https://i.ibb.co/3ms4Wbt/Screenshot-20220421-141549.png)|
