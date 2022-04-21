@@ -43,7 +43,7 @@ awesomeshot -c
 ```
 
 ## <a name="screenshot-result-path"></a>Screenshot Result PATH
-> **NOTE**: This variable works for argument `-a` or `--auto`. Make sure when your phone takes a screenshot the result file image PATH is the same as this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not the same, edit this variable value
+> **NOTE**: This variable works for argument `-a` or `--auto`. Make sure when your phone takes a screenshot the result file image PATH is the same as this variable. Default my phone screenshot result image PATH on `/sdcard/DCIM/Screenshots`. If not the same, edit this variable value
 
 You can check your default screenshot PATH by:
 
@@ -161,11 +161,11 @@ This variable serves to set tiny first border color (background image), change t
 first_border_color="${hex_color[0]}"
 ```
 
-> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[3]}` or `#A8D7FE`
+> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[4]}` or `#A8D7FE`
 
 |White|Blue Sky|
 |--|--|
-|![neofetch](https://i.ibb.co/zXJZTvN/Screenshot-20220421-141056.png)|![neofetch2](https://i.ibb.co/ZhxYn85/Screenshot-20220421-141337.png)|
+|![first_border_white](https://user-images.githubusercontent.com/66439853/164432200-60b2f83c-7bde-499b-899a-5a1f6aa4d9f4.png)|![first_border_bluesky](https://user-images.githubusercontent.com/66439853/164432300-8e075e0b-ac41-4124-bc0d-5103a89ba489.png)|
 
 ### <a name="first-border-size"></a>First Border Size
 This variable serves to set how many size of the first border
@@ -177,7 +177,7 @@ first_border_size=7
 
 |7|15|
 |--|--|
-|![neofetch2](https://i.ibb.co/ZhxYn85/Screenshot-20220421-141337.png)|![neofetch2-15](https://i.ibb.co/3ms4Wbt/Screenshot-20220421-141549.png)|
+|![first_border_7](https://user-images.githubusercontent.com/66439853/164432481-499538dd-f15c-4602-b650-550a48e93ecf.png)|![first_border_15](https://user-images.githubusercontent.com/66439853/164432499-414f9b1b-a538-40b1-a249-d58f1a7f9794.png)|
 
 ## <a name="rounded-corner"></a>Rounded Corner
 This variable serves to convert a rounded corner, change this value to blank or whatever for disable convert, and "yes" for enable function
@@ -208,7 +208,7 @@ This variable serves to set border color (background image), change this valueto
 second_border_color="${hex_color[0]}"
 ```
 
-> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[3]}` or `#A8D7FE`
+> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[4]}` or `#A8D7FE`
 
 |White|Blue Sky|
 |--|--|
