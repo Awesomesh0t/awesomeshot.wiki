@@ -172,7 +172,7 @@ This variable serves to set how many size of the first border
 > NOTE: make sure this value is small, otherwise it will look weird
 
 ```bash
-first_border_size=50
+first_border_size=7
 ```
 
 > For example I change the value to lower, it will give minimize background-size
