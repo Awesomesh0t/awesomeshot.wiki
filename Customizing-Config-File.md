@@ -14,10 +14,13 @@ The awesomeshot config file contains a variable that gives you total freedom ove
       - [Width Bar](#width-bar)
       - [Height Bar](#height-bar)
     - [Title Bar Color](#title-bar-color)
+  - [First Border](#first-border)
+    - [First Border Color](#first-border-color)
+    - [First Border Size](#first-border-size)
   - [Rounded Corner](#rounded-corner)
-  - [Border](#border)
-    - [Border Color](#border-color)
-    - [Border Size](#border-size)
+  - [Second Border](#second-border)
+    - [Second Border Color](#second-border-color)
+    - [Second Border Size](#second-border-size)
   - [Shadow](#shadow)
     - [Shadow Color](#shadow-color)
     - [Shadow Size](#shadow-size)
@@ -144,6 +147,40 @@ titlebar_color="${hex_color[0]}"
 titlebar_color="${hex_color[2]}"
 ```
 
+## <a name="first-border"></a>First Border
+This variable serves to convert tiny first border (background image) when editing the image, change this value to blank or whatever for disable convert and 'yes' for enable function
+
+```bash
+convert_first_border="yes"
+```
+
+### <a name="first-border-color"></a>First Border Color
+This variable serves to set tiny first border color (background image), change this value to 'none' for transparent background, if you want to custom the color, you can change this value with hex color or use the one in the array list.
+
+```bash
+first_border_color="${hex_color[0]}"
+```
+
+> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[3]}` or `#A8D7FE`
+
+|White|Blue Sky|
+|--|--|
+|![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|
+
+### <a name="first-border-size"></a>First Border Size
+This variable serves to set how many size of the first border
+> NOTE: make sure this value is small, otherwise it will look weird
+
+```bash
+first_border_size=50
+```
+
+> For example I change the value to lower, it will give minimize background-size
+
+|50|15|
+|--|--|
+|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|![neofetch2-15](https://user-images.githubusercontent.com/66439853/161391968-1fbf7e90-825d-406d-80e6-643a5a88b686.png)|
+
 ## <a name="rounded-corner"></a>Rounded Corner
 This variable serves to convert a rounded corner, change this value to blank or whatever for disable convert, and "yes" for enable function
 
@@ -159,18 +196,18 @@ border_radius=10
 
 ![2022-04-02_23-02](https://user-images.githubusercontent.com/66439853/161391366-b83660a1-333e-44f8-8589-413b304ea3b3.png)
 
-## <a name="border"></a>Border
-This variable serves to convert border (background image) when editing the image, change this value to blank or whatever for disable convert and "yes" for enable function
+## <a name="second-border"></a>Second Border
+This variable serves to convert border (background image) when editing the image, change this value to blank or whatever for disable convert and 'yes' for enable function
 
 ```bash
-convert_border="yes"
+convert_second_border="yes"
 ```
 
-### <a name="border-color"></a>Border Color
-This variable serves to set border color (background image), change this value to "none" for a transparent background, if you want to custom the color, you can change this value with a hex color or use the one in the array list.
+### <a name="second-border-color"></a>Second Border Color
+This variable serves to set border color (background image), change this valueto 'none' for transparent background, if you want to custom the color, you can change this value with hex color or use the one in the array list.
 
 ```bash
-border_color="${hex_color[0]}"
+second_border_color="${hex_color[0]}"
 ```
 
 > For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[3]}` or `#A8D7FE`
@@ -179,11 +216,11 @@ border_color="${hex_color[0]}"
 |--|--|
 |![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|
 
-### <a name="border-size"></a>Border Size
-This variable serves to set how many sizes of the border
+### <a name="second-border-size"></a>Second Border Size
+This variable serves to set how many size of the second border
 
 ```bash
-border_size=50
+second_border_size=50
 ```
 
 > For example I change the value to lower, it will give minimize background-size
