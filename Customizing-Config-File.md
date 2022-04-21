@@ -165,7 +165,7 @@ first_border_color="${hex_color[0]}"
 
 |White|Blue Sky|
 |--|--|
-|![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|
+|![neofetch](https://i.ibb.co/zXJZTvN/Screenshot-20220421-141056.png)|![neofetch2](https://i.ibb.co/ZhxYn85/Screenshot-20220421-141337.png)|
 
 ### <a name="first-border-size"></a>First Border Size
 This variable serves to set how many size of the first border
@@ -177,9 +177,9 @@ first_border_size=7
 
 > For example I change the value to lower, it will give minimize background-size
 
-|50|15|
+|7|15|
 |--|--|
-|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|![neofetch2-15](https://user-images.githubusercontent.com/66439853/161391968-1fbf7e90-825d-406d-80e6-643a5a88b686.png)|
+|![neofetch2](https://i.ibb.co/ZhxYn85/Screenshot-20220421-141337.png)|![neofetch2-15](https://i.ibb.co/3ms4Wbt/Screenshot-20220421-141549.png)|
 
 ## <a name="rounded-corner"></a>Rounded Corner
 This variable serves to convert a rounded corner, change this value to blank or whatever for disable convert, and "yes" for enable function
