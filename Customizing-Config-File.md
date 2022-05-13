@@ -14,6 +14,14 @@ The awesomeshot config file contains a variable that gives you total freedom ove
       - [Width Bar](#width-bar)
       - [Height Bar](#height-bar)
     - [Title Bar Color](#title-bar-color)
+    - [Convert Title Bar Text](#convert-title-bar-text)
+      - [Title Bar Text](#title-bar-text)
+      - [Text Position](#title-bar-text-position)
+      - [Text Size](#title-bar-text-size)
+      - [Text Color](#title-bar-text-color)
+      - [Text Background](#title-bar-text-background)
+      - [Text Font](#title-bar-text-font)
+      - [Text XY](#title-bar-text-xy)
   - [First Border](#first-border)
     - [First Border Color](#first-border-color)
     - [First Border Size](#first-border-size)
@@ -43,7 +51,7 @@ awesomeshot -c
 ```
 
 ## <a name="screenshot-result-path"></a>Screenshot Result PATH
-> **NOTE**: This variable works for argument `-a` or `--auto`. Make sure when your phone takes a screenshot the result file image PATH is the same as this variable. Default my phone screenshot result image PATH on `/sdcard/DCIM/Screenshots`. If not the same, edit this variable value
+> **NOTE**: This variable works for argument `-a` or `--auto`. Make sure when your phone takes a screenshot the result file image PATH is the same as this variable. Default my phone screenshot result image PATH on `/sdcard/Pictures/Screenshots`. If not the same, edit this variable value
 
 You can check your default screenshot PATH by:
 
@@ -147,6 +155,98 @@ titlebar_color="${hex_color[0]}"
 titlebar_color="${hex_color[2]}"
 ```
 
+## <a name="convert-title-bar-text"></a>Convert Title Bar Text
+This variable serves to convert the titlebar text, change this value to blank or whatever for disable function and "yes" for enable function.
+
+```bash
+convert_titlebar_text="yes"
+```
+
+### <a name="title-bar-text"></a>Title Bar Text
+This variable serves to set titlebar text, if you want to use icon you can search on Nerd Fonts Website [Nerd Font Cheat Sheet](https://www.nerdfonts.com/cheat-sheet)
+> NOTE: if you  use  icon  from Nerd Fonts, make sure "titlebar_text_font" using nerd fonts to!
+
+```bash
+titlebar_text="גּ awesomeshot"
+```
+
+|Default Text|Custom Text|
+|--|--|
+|![tb_text](https://user-images.githubusercontent.com/64394320/168324146-600acae0-e2b3-43ed-a042-522b9a53f59e.png)|![tb_text2](https://user-images.githubusercontent.com/64394320/168324176-b17f3c2e-9d22-4a38-9d92-dc285529bf07.png)|
+
+### <a name="title-bar-text-position"></a>Text Position
+This variable serves to set text position of footer, the value contain 8 wind direction: 
+
+- `NorthWest`
+- `North`
+- `NortEast`
+- `West`
+- `Center`
+- `East`
+- `SouthWest`
+- `South`
+- `SouthEast`
+
+```bash
+titlebar_text_position="North"
+```
+
+|North|NorthEast|
+|--|--|
+|![tb_text2](https://user-images.githubusercontent.com/64394320/168324176-b17f3c2e-9d22-4a38-9d92-dc285529bf07.png)|![tb_tp](https://user-images.githubusercontent.com/64394320/168324196-20eb54d4-6bdd-43c4-9ff2-310107bb4482.png)|
+
+### <a name="title-bar-text-size"></a>Text Size
+This variable serves to set font size
+
+```bash
+titlebar_text_size="35"
+```
+
+|35|25|
+|--|--|
+|![tb_text2](https://user-images.githubusercontent.com/64394320/168324176-b17f3c2e-9d22-4a38-9d92-dc285529bf07.png)|![tb_tz](https://user-images.githubusercontent.com/64394320/168324216-cdbf1946-ed13-4bd0-b683-64e49ae2deda.png)|
+
+### <a name="title-bar-text-color"></a>Text Color
+This variable serves to set the text color, if you want to custom the color, you can change this value with hex color or use the one in the array list.
+
+```bash
+titlebar_text_color="${hex_color[0]}"
+```
+
+|${hex_color[0]}|${hex_color[4]}|
+|--|--|
+|![tb_text2](https://user-images.githubusercontent.com/64394320/168324176-b17f3c2e-9d22-4a38-9d92-dc285529bf07.png)|![tb_tc](https://user-images.githubusercontent.com/64394320/168324228-88739bd9-8961-4240-9109-fea894ad52ef.png)|
+
+### <a name="title-bar-text-background"></a>Text Background
+This  variable  serves  to set titlebar text background color (background text), change this value to "none" for transparent background, if you want to custom the color, you
+can change this value with hex color or use the one in the array list.
+
+```bash
+titlebar_text_background="none"
+```
+
+|none|${hex_color[4]}|
+|--|--|
+|![tb_text2](https://user-images.githubusercontent.com/64394320/168324176-b17f3c2e-9d22-4a38-9d92-dc285529bf07.png)|![tb_tb](https://user-images.githubusercontent.com/64394320/168324246-c2fd7753-7383-4e1a-a958-cca86682b25c.png)|
+
+### <a name="title-bar-text-font"></a>Text Font
+This variable serves to set the font used when converting, you can check the list font available to use for ImageMagick by command:
+
+```bash
+magick convert -list font | grep -iE 'font:.*'
+```
+
+```bash
+titlebar_text_font="JetBrains-Mono-Medium-Nerd-Font-Complete"
+```
+
+### <a name="title-bar-text-xy"></a>Text XY
+This variable serves to set position of "X" and "Y" titlebar text
+
+```bash
+titlebar_text_xy="+0+5"
+```
+
 ## <a name="first-border"></a>First Border
 This variable serves to convert tiny first border (background image) when editing the image, change this value to blank or whatever for disable convert and 'yes' for enable function
 
@@ -161,23 +261,25 @@ This variable serves to set tiny first border color (background image), change t
 first_border_color="${hex_color[0]}"
 ```
 
-> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[4]}` or `#A8D7FE`
+> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[3]}` or `#A8D7FE`
 
 |White|Blue Sky|
 |--|--|
-|![first_border_white](https://user-images.githubusercontent.com/66439853/164432200-60b2f83c-7bde-499b-899a-5a1f6aa4d9f4.png)|![first_border_bluesky](https://user-images.githubusercontent.com/66439853/164432300-8e075e0b-ac41-4124-bc0d-5103a89ba489.png)|
+|![neofetch](https://user-images.githubusercontent.com/66439853/161391532-c8416092-4562-4aa7-8655-f286b75a7e47.png)|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|
 
 ### <a name="first-border-size"></a>First Border Size
 This variable serves to set how many size of the first border
 > NOTE: make sure this value is small, otherwise it will look weird
 
 ```bash
-first_border_size=7
+first_border_size=50
 ```
 
-|7|15|
+> For example I change the value to lower, it will give minimize background-size
+
+|50|15|
 |--|--|
-|![first_border_7](https://user-images.githubusercontent.com/66439853/164432481-499538dd-f15c-4602-b650-550a48e93ecf.png)|![first_border_15](https://user-images.githubusercontent.com/66439853/164432499-414f9b1b-a538-40b1-a249-d58f1a7f9794.png)|
+|![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|![neofetch2-15](https://user-images.githubusercontent.com/66439853/161391968-1fbf7e90-825d-406d-80e6-643a5a88b686.png)|
 
 ## <a name="rounded-corner"></a>Rounded Corner
 This variable serves to convert a rounded corner, change this value to blank or whatever for disable convert, and "yes" for enable function
@@ -208,7 +310,7 @@ This variable serves to set border color (background image), change this valueto
 second_border_color="${hex_color[0]}"
 ```
 
-> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[4]}` or `#A8D7FE`
+> For example I change the Hex Color to Blue Sky by changing the index array list to `${hex_color[3]}` or `#A8D7FE`
 
 |White|Blue Sky|
 |--|--|
