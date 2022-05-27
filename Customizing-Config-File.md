@@ -29,6 +29,8 @@ The awesomeshot config file contains a variable that gives you total freedom ove
   - [Second Border](#second-border)
     - [Second Border Color](#second-border-color)
     - [Second Border Size](#second-border-size)
+  - [Second Border Gradient Color](#second-border-gradient-color)
+    - [Interpolate Method](#interpolate-method)
   - [Shadow](#shadow)
     - [Shadow Color](#shadow-color)
     - [Shadow Size](#shadow-size)
@@ -328,6 +330,20 @@ second_border_size=50
 |50|15|
 |--|--|
 |![neofetch2](https://user-images.githubusercontent.com/66439853/161391629-d51ac689-d754-4279-9be7-192428ee680d.png)|![neofetch2-15](https://user-images.githubusercontent.com/66439853/161391968-1fbf7e90-825d-406d-80e6-643a5a88b686.png)|
+
+## <a name="second-border-gradient-color"></a>Second Border Gradient Color
+This variable severs to convert border with gradient color, change this value to blank or whatever for disable convert and 'yes' for enable function
+
+### <a name="interpolate-method"></a>Interpolate Method
+This variable serves to convert gradient color method
+> More information: https://legacy.imagemagick.org/Usage/misc/
+List available method:
+- saddle
+- mesh
+
+| Saddle | Mesh |
+|--|--|
+![saddle](https://user-images.githubusercontent.com/64394320/170648975-a487329a-31f1-4a74-81be-b8877719d06c.jpg)|![mesh](https://user-images.githubusercontent.com/64394320/170648997-96f8f4f7-9b3e-4927-ae18-c56d706e5f91.png)
 
 ## <a name="shadow"></a>Shadow
 This variable serves to convert the shadow of the image, change this value to blank or whatever for disable function, and "yes" for enable function.
